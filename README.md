@@ -214,3 +214,51 @@ See [contributing guide](CONTRIBUTING.md). Reach out to us at [Discord](https://
 ## 📄 License
 
 Source code in this repository is made available under the [Apache License Version 2.0](LICENSE.md).
+
+# Ophtha Med Reminder (Expo + Firebase)
+
+Version 0.1 (MVP). Cross-platform medication reminder for ophthalmic patients.
+
+## Features
+- First-launch setup: name, medication, type (pill/drops), doses per reminder, multiple reminder times, medication photo upload (camera/library)
+- Local notifications via Expo Notifications; full-screen alarm UI with snooze and dismiss
+- Dismiss confirmation popup with logging to Firestore
+- History screen with taken/missed per day and adherence % for 7 and 30 days
+
+## Tech
+- Expo (SDK 51), React Native, React Native Paper
+- Firebase (Auth - anonymous, Firestore, Storage)
+
+## Getting started
+1. Install Node 18+ and Expo CLI.
+2. Fill Firebase config in `app.json` under `expo.extra.firebase`:
+```
+{
+  "expo": {
+    "extra": {
+      "firebase": {
+        "apiKey": "...",
+        "authDomain": "...",
+        "projectId": "...",
+        "storageBucket": "...",
+        "messagingSenderId": "...",
+        "appId": "..."
+      }
+    }
+  }
+}
+```
+3. Install dependencies:
+```
+npm install
+```
+4. Start the app:
+```
+npx expo start
+```
+5. On first run, grant notification and camera permissions.
+
+## Notes
+- Snooze schedules a one-off local notification +10 minutes.
+- Adherence assumes each scheduled reminder corresponds to one opportunity per day; adjust if your dosing differs.
+- Assets placeholders are used if no image is set.
