@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Ophtha Med Reminder",
+    "slug": "ophtha-med-reminder",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "medreminder",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "permissions": [
+        "VIBRATE",
+        "SCHEDULE_EXACT_ALARM"
+      ],
+      "useNextNotificationsApi": true
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#0077CC"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      },
+      "firebase": {
+        "apiKey": "YOUR_FIREBASE_API_KEY",
+        "authDomain": "YOUR_FIREBASE_AUTH_DOMAIN",
+        "projectId": "YOUR_FIREBASE_PROJECT_ID",
+        "storageBucket": "YOUR_FIREBASE_STORAGE_BUCKET",
+        "messagingSenderId": "YOUR_FIREBASE_MESSAGING_SENDER_ID",
+        "appId": "YOUR_FIREBASE_APP_ID"
+      }
+    }
+  }
+}
